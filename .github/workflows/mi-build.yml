@@ -1,0 +1,41 @@
+name: Mi Bloom - Compilar instalador
+
+on:
+  push:
+    branches: [mi-bloom]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2.2.0
+        with:
+          bun-version: 1.4.0
+
+      - uses: dtolnay/rust-toolchain@6bed0761d98439e5a578e2877258200ad565ba87 # stable
+        with:
+          toolchain: stable
+
+      - uses: Swatinem/rust-cache@6323deb102c322ba6fcbdcafc7e3dddab59af2b6 # v2.9.2
+        with:
+          workspaces: src-tauri
+
+      - name: Instalar dependencias
+        run: bun install --frozen-lockfile
+
+      - name: Compilar instalador
+        run: bun run tauri build --bundles nsis
+
+      - name: Subir instalador
+        uses: actions/upload-artifact@v4
+        with:
+          name: Bloom-instalador
+          path: src-tauri/target/release/bundle/nsis/*.exe
+          retention-days: 30
