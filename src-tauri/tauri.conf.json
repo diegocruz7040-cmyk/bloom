@@ -30,7 +30,8 @@
         "skipTaskbar": true,
         "shadow": false,
         "visible": false,
-        "dragDropEnabled": true
+        "dragDropEnabled": true,
+        "additionalBrowserArgs": "--disable-features=msWebOOUI,msPdfOOUI,msSmartScreenProtection --renderer-process-limit=1 --disable-background-networking --disable-component-update --disable-extensions"
       },
       {
         "label": "settings",
@@ -51,7 +52,8 @@
         "skipTaskbar": false,
         "shadow": true,
         "visible": false,
-        "center": true
+        "center": true,
+        "additionalBrowserArgs": "--disable-features=msWebOOUI,msPdfOOUI,msSmartScreenProtection --renderer-process-limit=1 --disable-background-networking --disable-component-update --disable-extensions"
       },
       {
         "label": "overlay",
@@ -72,7 +74,8 @@
         "focus": false,
         "skipTaskbar": true,
         "shadow": false,
-        "visible": false
+        "visible": false,
+        "additionalBrowserArgs": "--disable-features=msWebOOUI,msPdfOOUI,msSmartScreenProtection --renderer-process-limit=1 --disable-background-networking --disable-component-update --disable-extensions"
       },
       {
         "label": "dock",
@@ -93,7 +96,8 @@
         "focus": false,
         "skipTaskbar": true,
         "shadow": false,
-        "visible": false
+        "visible": false,
+        "additionalBrowserArgs": "--disable-features=msWebOOUI,msPdfOOUI,msSmartScreenProtection --renderer-process-limit=1 --disable-background-networking --disable-component-update --disable-extensions"
       }
     ],
     "security": {
