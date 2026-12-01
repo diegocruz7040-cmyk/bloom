@@ -216,7 +216,8 @@
 			"imageAlt": "Vista previa {{index}}"
 		},
 		"toast": {
-			"setIconFailed": "No se pudo cambiar el ícono"
+			"setIconFailed": "No se pudo cambiar el ícono",
+			"actionFailed": "No se pudo completar esta acción."
 		}
 	},
 	"notch": {
@@ -518,7 +519,8 @@
 			"diskManagement": "Administración de discos",
 			"computerManagement": "Administración de equipos",
 			"taskManager": "Administrador de tareas",
-			"taskbarSettings": "Configuración de la barra de tareas"
+			"taskbarSettings": "Configuración de la barra de tareas",
+			"installedApps": "Aplicaciones instaladas"
 		},
 		"dockExtras": {
 			"desktop": "Escritorio",
@@ -601,7 +603,8 @@
 		"generalTab": {
 			"welcomeToBloom": "Te damos la bienvenida a Bloom",
 			"replaySetupAndTheQuickGuide": "Repetir la configuración inicial y la guía rápida",
-			"openSetup": "Abrir configuración inicial"
+			"openSetup": "Abrir configuración inicial",
+			"saveBeforeSetup": "Guarda tus ajustes correctamente antes de abrir la configuración."
 		},
 		"notchTab": {
 			"restOnTheTopEdgeForNotchedgedelayMsToReveal": "Deja el mouse {{notchEdgeDelay}} ms en el borde superior para mostrarlo",
@@ -622,11 +625,14 @@
 			"keepItems": "Conservar elementos",
 			"keepShelfItemsAfterBloomCloses": "Conservar los elementos del estante al cerrar Bloom",
 			"chooseStatusWidgets": "Elegir widgets de estado ",
-			"arrangeWhatAppearsBesideTheClock": "Ordena lo que aparece junto al reloj"
+			"arrangeWhatAppearsBesideTheClock": "Ordena lo que aparece junto al reloj",
+			"atLeastOnePanel": "El notch necesita al menos un panel"
 		},
 		"previewDock": {
 			"dockIsOff": "El dock está desactivado",
-			"previewName": "Vista previa de {{name}}"
+			"previewName": "Vista previa de {{name}}",
+			"folders": "Carpetas",
+			"customFolder": "Carpeta personalizada"
 		},
 		"previewMediaPlayer": {
 			"sampleTrack": "Canción de ejemplo",
